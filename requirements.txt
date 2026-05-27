@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn==1.6.1
+joblib
+yfinance
+openai
+azure-cognitiveservices-speech
+azure-ai-ml
+azure-identity
+matplotlib
