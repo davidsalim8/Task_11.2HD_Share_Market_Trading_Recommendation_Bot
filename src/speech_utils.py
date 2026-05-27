@@ -6,7 +6,6 @@ try:
 except ImportError:
     speechsdk = None
 
-# Put your Azure Speech values here.
 AZURE_SPEECH_KEY = "PASTE_KEY_HERE"
 AZURE_SPEECH_REGION = "eastus2"
 AZURE_SPEECH_LANGUAGE = "en-AU"
@@ -58,7 +57,6 @@ def text_to_speech(text):
 
     speech_config.speech_synthesis_voice_name = AZURE_SPEECH_VOICE
 
-    # Return audio as WAV bytes instead of saving to a temporary file
     speech_config.set_speech_synthesis_output_format(speechsdk.SpeechSynthesisOutputFormat.Riff16Khz16BitMonoPcm)
 
     synthesizer = speechsdk.SpeechSynthesizer(speech_config=speech_config, audio_config=None)
